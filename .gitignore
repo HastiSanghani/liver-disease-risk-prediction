@@ -45,8 +45,5 @@ Editor settings
 
 .vscode/
 .idea/
-.streamlit/secrets.toml
 
-# Editor settings
-.vscode/
-.idea/
+
