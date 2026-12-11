@@ -139,6 +139,3 @@ Citation
 
 If you use this repository in academic work, please cite the associated research paper once its publication details are available.
 
-License
-
-A repository licence will be added after confirming the redistribution rights of the code and model artifacts.
