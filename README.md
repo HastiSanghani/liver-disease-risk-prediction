@@ -67,6 +67,78 @@ The project uses:
 
 The explanations are compared across leakage-aware and leakage-prone model settings.
 
+Repository Structure
+
 liver-disease-risk-prediction/
 ├── README.md
 ├── .gitignore
+├── requirements.txt
+├── notebooks/
+│   └── final_research.ipynb
+├── models/
+│   └── honest_model_artifact.joblib
+├── dashboard/
+│   └── app.py
+└── results/
+    ├── figures/
+
+Installation
+
+Clone this repository:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd liver-disease-risk-prediction
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Running the Streamlit Dashboard
+
+Run:
+
+streamlit run dashboard/app.py
+
+Ensure that the trained model artifact is available at the path expected by the application.
+
+Model Artifact
+
+The models/ directory contains the saved leakage-free model artifact used in the research.
+
+The artifact includes trained model and preprocessing information. Refer to the notebook for the training and evaluation methodology.
+
+Reproducibility
+
+The research notebook contains the complete experimental workflow, including data auditing, model evaluation, external validation and explainability analysis.
+
+Reported performance metrics refer to the specified validation procedures in the research manuscript. They should not be interpreted as clinical diagnostic performance.
+
+Limitations
+
+The experiments use publicly available research datasets.
+
+Dataset overlap limits independent external validation.
+
+Model predictions are intended for research and educational purposes only.
+
+The system is not a substitute for professional medical diagnosis.
+
+Disclaimer
+
+This project is an academic research implementation. It is not intended for clinical decision-making or medical diagnosis.
+
+Authors
+Hasti Sanghani 
+Dr. Jayshree Ravi
+
+Department of Computer Science, SVKM’s Mithibai College of Arts, Chauhan
+Institute of Science and Amrutben Jivanlal College of Commerce and Economics,
+Mumbai, India
+
+Citation
+
+If you use this repository in academic work, please cite the associated research paper once its publication details are available.
+
+License
+
+A repository licence will be added after confirming the redistribution rights of the code and model artifacts.
